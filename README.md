@@ -1,5 +1,16 @@
-# [johnppinto.github.io](https://johnppinto.github.io/)
+# Portfolio Website
 
-# Data Science Portfolio by John Pinto
+This is my personal portfolio website built using HTML, CSS, JavaScript, and Bootstrap. It showcases my skills, projects, and experience as a Front-End and Web Automation Developer. The website is fully responsive and includes smooth animations, project showcases, and a contact form.
 
-This is my personal portfolio containing a compilation of notebooks on different projects in the field of data science. This portfolio includes projects that I have researched out of interest and curiosity during my learning in the subject of data analysis and machine learning.
+## Technologies Used
+
+HTML, CSS, JavaScript, Bootstrap, AOS Animation
+
+## Features
+
+Responsive design, smooth scrolling, animated sections, project showcase, and contact form.
+
+## Contact
+
+Email: [beimnigirma@gmail.com](mailto:beimnigirma@gmail.com)
+GitHub: https://github.com/beimni-dev
