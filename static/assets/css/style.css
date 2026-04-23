@@ -2,9 +2,9 @@
 
 :root {
     --color-text: #ffffff;
-    --color-base: #3b5493;
-    --color-base2: #243665;
-    --color-brand: #71d5b2;
+    --color-base: #03001e;
+    --color-base2: #08003a;
+    --color-brand: #2682e5;
     --sidebar-width: 260px;
     --font-base: "Roboto Slab";
 }
@@ -230,3 +230,27 @@ img {
         border-right: 1px solid var(--color-brand);
     }
 }
+/* ===== RESUME ===== */
+.resume-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.resume-col h3 {
+  font-size: 1.15rem; margin-bottom: 100rem;
+  display: flex; align-items:center; gap: 0.5rem; color: var(--primary);
+}
+.timeline { position: relative; padding-left: 1.5rem; }
+.timeline::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 2px; background: var(--border);
+}
+.timeline-item { position: relative; margin-bottom: 10rem; }
+.timeline-dot {
+  position: absolute; left: -1.6rem; top: 2px;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--primary); border: 2px solid var(--bg-alt);
+}
+.timeline-date {
+  font-size: 0.78rem; color: var(--primary); font-weight: 600;
+  text-transform: uppercase; letter-spacing: 1px;
+}
+.timeline-content h4 { margin: 0.3rem 0 0.4rem; font-size: 0.98rem; }
+.timeline-content p { color: var(--text-muted); font-size: 0.88rem; }
+.resume-download { text-align: center; margin-top: 0.5rem; }
